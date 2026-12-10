@@ -10,9 +10,21 @@
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="index.html">EPS <span>Facile</span></a>
-    <nav class="nav" aria-label="Navigation principale">
+  <div class="head-in">
+    <input type="checkbox" id="navtog" class="nav-tog" aria-hidden="true" tabindex="-1">
+    <div class="head-top">
+      <a class="brand" href="index.html">EPS <span>Facile</span></a>
+      <label for="navtog" class="nav-btn">Rubriques</label>
+      <nav class="nav-util" aria-label="Rubriques secondaires">
+        <a href="memorandums.html">Mémorandums</a>
+        <a href="sport-scolaire.html">Sport scolaire</a>
+        <a href="videos.html">Vidéos</a>
+        <a href="eap-2026.html">EAP 2026</a>
+        <a href="titularisation.html">Titularisation</a>
+      </nav>
+    </div>
+    <div class="head-nav">
+      <nav class="nav" aria-label="Navigation principale">
         <a href="index.html" aria-current="page">Accueil</a>
         <a href="cycles.html">Cycles et fiches</a>
         <a href="applications.html">Applications</a>
@@ -20,92 +32,139 @@
         <a href="epstb-college.html">epsTB collège</a>
         <a href="bibliotheque.html">Bibliothèque</a>
         <a href="articles.html">Articles</a>
-        <a href="memorandums.html">Mémorandums</a>
-        <a href="sport-scolaire.html">Sport scolaire</a>
-        <a href="videos.html">Vidéos</a>
-        <a href="eap-2026.html">EAP 2026</a>
-        <a href="titularisation.html">Titularisation</a>
-    </nav>
+      </nav>
+    </div>
   </div>
 </header>
 <main id="contenu">
 
-  <div class="wrap">
-    <section class="hero"><div class="hero-in">
-    <p class="kicker">Éducation physique et sportive · Maroc</p>
-    <h1>Des cycles, des fiches et des outils pour enseigner l'EPS, adossés aux textes officiels.</h1>
-    <p class="lead">Le collège suit les orientations pédagogiques de 2009, le lycée celles de 2007. Chaque page de ce site indique le texte dont elle dépend et la page exacte, pour que rien ne repose sur une supposition.</p>
-    </div></section>
-    <p>EPS Facile met à disposition des professeurs d'éducation physique et sportive des cycles et des fiches de séance adossés aux textes officiels, deux applications qui calculent la note sur 20 et les allures d'entraînement, la bibliothèque des textes de référence, les mémorandums ministériels et l'actualité du sport scolaire.</p>
+  <section class="hero">
+    <div class="hero-txt">
+      <p class="kicker">Éducation physique et sportive · Maroc</p>
+      <h1>Des cycles, des fiches et des outils pour enseigner l'EPS, adossés aux textes officiels.</h1>
+      <p class="lead">Le collège suit les orientations pédagogiques de 2009, le lycée celles de 2007. Chaque page de ce site indique le texte dont elle dépend et la page exacte, pour que rien ne repose sur une supposition.</p>
+      <p class="actions"><a class="cta" href="cycles.html">Voir les cycles et les fiches</a><a class="cta secondaire" href="bibliotheque.html">La bibliothèque</a></p>
+    </div>
+    <div class="hero-media">
+      <img src="assets/hero.jpg" width="1429" height="804" alt="Illustration : piste d'athlétisme, carnet de séance, chronomètre, cône et ballon, dessinés au trait vert et ocre.">
+    </div>
+  </section>
 
+  <section class="band band-tight">
+    <div class="shell">
+      <div class="stats">
+        <div><b>5</b><span>cycles de dix séances, du diagnostic à l'évaluation sommative</span></div>
+        <div><b>10</b><span>séances par cycle, avec la fiche officielle remplie</span></div>
+        <div><b>2</b><span>applications de calcul qui marchent hors ligne</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <div class="sec-head">
+        <h2>Quatre entrées</h2>
+        <a href="cycles.html">Tout le catalogue →</a>
+      </div>
       <ol class="paths">
         <li>
-          <img class="ico" src="assets/ico-cycle.png" alt="" width="56" height="56" loading="lazy">
+          <img src="assets/ico-cycle.png" width="88" height="88" alt="" loading="lazy">
           <div class="n">01</div>
           <h3>Préparer un cycle</h3>
           <p>Cinq cycles de dix séances, du diagnostic à l'évaluation sommative, avec l'objectif terminal et les compétences retenues.</p>
           <a href="cycles.html">Voir les cycles</a>
         </li>
         <li>
-          <img class="ico" src="assets/ico-seance.png" alt="" width="56" height="56" loading="lazy">
+          <img src="assets/ico-seance.png" width="88" height="88" alt="" loading="lazy">
           <div class="n">02</div>
           <h3>Préparer une séance</h3>
           <p>La fiche officielle, remplie : objectif, but, critères de réussite et de réalisation, consignes, variables de régulation.</p>
           <a href="cycles/course-duree.html#fiche">Voir une fiche</a>
         </li>
         <li>
-          <img class="ico" src="assets/ico-vma.png" alt="" width="56" height="56" loading="lazy">
+          <img src="assets/ico-note.png" width="88" height="88" alt="" loading="lazy">
           <div class="n">03</div>
           <h3>Noter et mesurer</h3>
           <p>VMA et allures d'entraînement, et la note sur 20 composée selon la grille officielle. Les deux applications marchent hors ligne.</p>
           <a href="applications.html">Ouvrir les applications</a>
         </li>
         <li>
-          <img class="ico" src="assets/ico-note.png" alt="" width="56" height="56" loading="lazy">
+          <img src="assets/ico-vma.png" width="88" height="88" alt="" loading="lazy">
           <div class="n">04</div>
           <h3>Tenir l'année</h3>
           <p>epsTB : classes, cycles, planning des séances, absences, observations et notes, dans un seul fichier qui fonctionne hors ligne.</p>
           <a href="epstb.html">Voir epsTB</a>
         </li>
-        <li>
-          <img class="ico" src="assets/ico-biblio.png" alt="" width="56" height="56" loading="lazy">
-          <div class="n">05</div>
-          <h3>Passer l'EAP 2026</h3>
-          <p>Promotion au premier grade des enseignants d’éducation physique et sportive du secondaire collégial et du secondaire qualifiant.</p>
-          <a href="eap-2026.html">Ouvrir la page EAP 2026</a>
-        </li>
-        <li>
-          <img class="ico" src="assets/ico-sport.png" alt="" width="56" height="56" loading="lazy">
-          <div class="n">06</div>
-          <h3>Préparer la titularisation</h3>
-          <p>La titularisation des professeurs stagiaires au Maroc : la commission, les trois notes, le calendrier des sessions. Une procédure générale, la même pour toutes les disciplines.</p>
-          <a href="titularisation.html">Ouvrir la page Titularisation</a>
-        </li>
-        <li>
-          <img class="ico" src="assets/ico-cycle.png" alt="" width="56" height="56" loading="lazy">
-          <div class="n">07</div>
-          <h3>Tenir l'année au collège</h3>
-          <p>epsTB collège : 1AC, 2AC et 3AC, six cycles, planning des séances, absences, grilles d'observation, notes et tests physiques, dans un seul fichier qui fonctionne hors ligne.</p>
-          <a href="epstb-college.html">Voir epsTB collège</a>
-        </li>
       </ol>
-    <h2>Le cadre, en deux lignes</h2>
-    <p>Le collège travaille par modules : deux modules par niveau, chacun composé de trois cycles de dix ou douze séances, dont une séance de connaissances théoriques. Le lycée suit la même architecture, avec six modules répartis sur le tronc commun, la première et la deuxième année du baccalauréat.</p>
-    <p>Dans les deux cycles, une séance de cycle est consacrée à l'observation et à l'évaluation diagnostique, les séances d'apprentissage comportent une évaluation formative continue, et la dernière séance du cycle est l'évaluation sommative, notée selon la grille officielle.</p>
-    <div class="cite">
-      <p>« La séance d'évaluation totale ou finale est la séance qui clôt le cycle ; elle vise à révéler le bilan final des acquis […] et à attribuer à l'élève une note chiffrée conformément à la grille d'évaluation officielle. »</p>
-      <p class="src">Orientations pédagogiques du collège, 2009, p. 14 (traduit de l'arabe)</p>
     </div>
-    <h2>Ce que vous ne trouverez pas ici</h2>
-    <p>Pas de barème inventé, pas de cycle « clé en main » présenté comme une prescription. Les grilles de notation, les objectifs terminaux, les longueurs de cycle et les barèmes d'athlétisme viennent des textes officiels et sont cités. Les progressions, les situations et les fiches sont des propositions d'enseignement : elles s'adaptent à vos classes, à vos installations et à votre projet pédagogique.</p>
-    <p>Les textes sont dans la <a href="bibliotheque.html">bibliothèque</a>, en PDF, avec les pages utiles signalées.</p>
-  </div>
+  </section>
+
+  <section class="band band-tint">
+    <div class="shell">
+      <div class="split">
+        <div class="panel">
+          <div class="cite">
+            <p>« La séance d'évaluation totale ou finale est la séance qui clôt le cycle ; elle vise à révéler le bilan final des acquis […] et à attribuer à l'élève une note chiffrée conformément à la grille d'évaluation officielle. »</p>
+            <p class="src">Orientations pédagogiques du collège, 2009, p. 14 (traduit de l'arabe)</p>
+          </div>
+        </div>
+        <div>
+          <h2>Le cadre, en deux lignes</h2>
+          <p>Le collège travaille par modules : deux modules par niveau, chacun composé de trois cycles de dix ou douze séances, dont une séance de connaissances théoriques. Le lycée suit la même architecture, avec six modules répartis sur le tronc commun, la première et la deuxième année du baccalauréat.</p>
+          <p>Dans les deux cycles, une séance de cycle est consacrée à l'observation et à l'évaluation diagnostique, les séances d'apprentissage comportent une évaluation formative continue, et la dernière séance du cycle est l'évaluation sommative, notée selon la grille officielle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="shell">
+      <h2>Ce que vous ne trouverez pas ici</h2>
+      <p>Pas de barème inventé, pas de cycle « clé en main » présenté comme une prescription. Les grilles de notation, les objectifs terminaux, les longueurs de cycle et les barèmes d'athlétisme viennent des textes officiels et sont cités. Les progressions, les situations et les fiches sont des propositions d'enseignement : elles s'adaptent à vos classes, à vos installations et à votre projet pédagogique.</p>
+      <p>Les textes sont dans la <a href="bibliotheque.html">bibliothèque</a>, en PDF, avec les pages utiles signalées.</p>
+    </div>
+  </section>
+
+  <section class="band band-tint band-tight">
+    <div class="shell">
+      <div class="split">
+        <div>
+          <h2 style="margin-bottom:8px">Commencer par les cycles</h2>
+          <p class="small" style="margin:0">Cinq cycles prêts à lire, chacun avec sa fiche de séance et son évaluation sur 20.</p>
+        </div>
+        <p class="actions"><a class="cta" href="cycles.html">Ouvrir les cycles</a><a class="cta secondaire" href="applications.html">Les applications</a></p>
+      </div>
+    </div>
+  </section>
+
 </main>
 <footer class="site-foot">
-  <div class="wrap">
-    <span>EPS Facile — éducation physique et sportive, Maroc.</span>
-    <span>Textes de référence : <a href="bibliotheque.html">OP 2009 (collège) et OP 2007 (lycée)</a>.</span>
-    <span>Site statique, sans traceur ni cookie.</span>
+  <div class="shell">
+    <div>
+      <div class="brand">EPS <span>Facile</span></div>
+      <p>Cycles, fiches de séance et outils de notation pour l'EPS au collège et au lycée, au Maroc.</p>
+    </div>
+    <div>
+      <h2>Le site</h2>
+      <ul>
+        <li><a href="cycles.html">Cycles et fiches</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="bibliotheque.html">Bibliothèque</a></li>
+        <li><a href="articles.html">Articles</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Textes de référence</h2>
+      <ul>
+        <li><a href="bibliotheque.html">OP 2009 — collège</a></li>
+        <li><a href="bibliotheque.html">OP 2007 — lycée</a></li>
+        <li><a href="memorandums.html">Mémorandums ministériels</a></li>
+      </ul>
+    </div>
+    <div class="foot-legal">
+      <span>EPS Facile — éducation physique et sportive, Maroc.</span>
+      <span>Site statique, sans traceur ni cookie.</span>
+    </div>
   </div>
 </footer>
 </body>
