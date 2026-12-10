@@ -10,27 +10,35 @@
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="index.html">EPS <span>Facile</span></a>
-    <nav class="nav" aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="cycles.html">Cycles et fiches</a>
-        <a href="applications.html">Applications</a>
-        <a href="epstb.html">epsTB lycée</a>
-        <a href="epstb-college.html">epsTB collège</a>
-        <a href="bibliotheque.html">Bibliothèque</a>
-        <a href="articles.html">Articles</a>
+  <div class="head-in">
+    <input type="checkbox" id="navtog" class="nav-tog" aria-hidden="true" tabindex="-1">
+    <div class="head-top">
+      <a class="brand" href="index.html">EPS <span>Facile</span></a>
+      <label for="navtog" class="nav-btn">Rubriques</label>
+      <nav class="nav-util" aria-label="Rubriques secondaires">
         <a href="memorandums.html">Mémorandums</a>
         <a href="sport-scolaire.html">Sport scolaire</a>
         <a href="videos.html">Vidéos</a>
         <a href="eap-2026.html">EAP 2026</a>
         <a href="titularisation.html">Titularisation</a>
-    </nav>
+      </nav>
+    </div>
+    <div class="head-nav">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="cycles.html">Cycles et fiches</a>
+        <a href="applications.html">Applications</a>
+        <a href="epstb.html" aria-current="page">epsTB lycée</a>
+        <a href="epstb-college.html">epsTB collège</a>
+        <a href="bibliotheque.html">Bibliothèque</a>
+        <a href="articles.html">Articles</a>
+      </nav>
+    </div>
   </div>
 </header>
 <main id="contenu">
 
-  <div class="wrap">
+  <div class="shell">
     <p class="kicker">Applications</p>
     <h1>epsTB, le tableau de bord du professeur d'EPS.</h1>
     <p class="lead">Classes, cycles, planning des séances, absences, grille d'observation et notes : l'année tient dans un seul fichier, qui s'ouvre dans le navigateur et fonctionne sans connexion.</p>
@@ -68,10 +76,32 @@
   </div>
 </main>
 <footer class="site-foot">
-  <div class="wrap">
-    <span>EPS Facile — éducation physique et sportive, Maroc.</span>
-    <span>Textes de référence : <a href="bibliotheque.html">OP 2009 (collège) et OP 2007 (lycée)</a>.</span>
-    <span>Site statique, sans traceur ni cookie.</span>
+  <div class="shell">
+    <div>
+      <div class="brand">EPS <span>Facile</span></div>
+      <p>Cycles, fiches de séance et outils de notation pour l'EPS au collège et au lycée, au Maroc.</p>
+    </div>
+    <div>
+      <h2>Le site</h2>
+      <ul>
+        <li><a href="cycles.html">Cycles et fiches</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="bibliotheque.html">Bibliothèque</a></li>
+        <li><a href="articles.html">Articles</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Textes de référence</h2>
+      <ul>
+        <li><a href="bibliotheque.html">OP 2009 — collège</a></li>
+        <li><a href="bibliotheque.html">OP 2007 — lycée</a></li>
+        <li><a href="memorandums.html">Mémorandums ministériels</a></li>
+      </ul>
+    </div>
+    <div class="foot-legal">
+      <span>EPS Facile — éducation physique et sportive, Maroc.</span>
+      <span>Site statique, sans traceur ni cookie.</span>
+    </div>
   </div>
 </footer>
 </body>
