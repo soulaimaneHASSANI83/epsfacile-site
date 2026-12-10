@@ -347,3 +347,9 @@ th:first-child,td:first-child{padding-left:16px}
 .site-foot .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;font-family:var(--sans);font-size:13px;color:var(--foot-ink)}
 .site-foot .wrap a{color:var(--foot-link)}
 @media (max-width:900px){.site-head .nav{margin-left:0;width:100%;font-size:13px;gap:2px 14px}}
+
+/* Badge « choix pédagogique » et encadré de bas de page des cycles */
+.tag{display:inline-block;font:600 11px/1.4 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:#3d5b38;background:#e6ecdc;border:1px solid #bfcbaf;border-radius:3px;padding:1px 6px;margin:0 3px;vertical-align:1px;white-space:nowrap}
+.notice{border-left:3px solid var(--accent);background:var(--accent-soft);padding:15px 17px;margin:28px 0 0}
+.notice p{margin:0 0 9px}
+.notice p:last-child{margin-bottom:0}
