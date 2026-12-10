@@ -192,3 +192,6 @@ tbody tr:last-child td{border-bottom:1px solid var(--ink-soft)}
   a{color:inherit;border:0}
   .cite{border-left:2pt solid #000}
 }
+
+.cta{display:inline-block;margin:6px 0 10px;padding:12px 24px;border:1px solid var(--accent);border-radius:2px;background:var(--accent);color:#fff;font-family:var(--sans);font-size:15px;letter-spacing:.02em;border-bottom:1px solid var(--accent)}
+.cta:hover{background:#22463a;border-color:#22463a;color:#fff}
