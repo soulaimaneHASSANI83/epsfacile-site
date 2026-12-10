@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note sur 20 — EPS Facile</title>
+<meta name="description" content="Calcul de la note d&#x27;EPS sur 20 selon la grille officielle du collège (OP 2009) et du lycée (OP 2007).">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html">EPS <span>Facile</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="../cycles.html">Cycles et fiches</a>
+        <a href="../applications.html" aria-current="page">Applications</a>
+        <a href="../bibliotheque.html">Bibliothèque</a>
+        <a href="../articles.html">Articles</a>
+        <a href="../memorandums.html">Mémorandums</a>
+        <a href="../sport-scolaire.html">Sport scolaire</a>
+        <a href="../videos.html">Vidéos</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+  <div class="wrap">
+    <p class="kicker">Applications</p>
+    <h1>Note sur 20</h1>
+    <p class="lead">Les quatre composantes de la note d'EPS, avec les maxima de la grille officielle du niveau.</p>
+    <section class="tool" id="note">
+      <h2>Note sur 20</h2>
+      <p class="hint">La note d'EPS se compose, elle ne s'invente pas. Choisissez le cadre, le niveau et la famille d'APS : les maxima affichés sont ceux de la grille officielle.</p>
+      <p class="hint">Les maxima changent avec l'année, et c'est le texte qui le veut : au collège, le comportement moteur vaut 8 en 1re année, 7 en 2e, 6 en 3e, et le comportement 3, 4 puis 5 (OP 2009, p. 16). Au lycée, c'est la capacité sportive qui progresse, de 6 en tronc commun à 7 en 2e année (OP 2007, p. 16). Le total reste 20 dans tous les cas.</p>
+      <div class="field-row">
+        <div class="field">
+          <label for="cadre">Cadre</label>
+          <select id="cadre">
+            <option value="college">Collège — OP 2009</option>
+            <option value="lycee">Lycée — OP 2007</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="niveau">Niveau</label>
+          <select id="niveau"></select>
+        </div>
+        <div class="field">
+          <label for="famille">Famille d'APS</label>
+          <select id="famille">
+            <option value="athle">Athlétisme</option>
+            <option value="collectif">Sports collectifs</option>
+            <option value="gym">Gymnastique</option>
+          </select>
+        </div>
+      </div>
+      <div id="champs"></div>
+      <div class="formula" id="formule"></div>
+      <div class="out" id="note-out" aria-live="polite"></div>
+    </section>
+    <h2>Ce que cette application ne fait pas</h2>
+    <p>Le calcul additionne les composantes ; il ne remplace pas le barème. La note de capacité en athlétisme se lit dans le barème officiel, qui donne la valeur de la performance réalisée : annexe 3 des orientations pédagogiques du lycée, annexe 3 de celles du collège. De même, la note d'exécution en gymnastique suit les déductions prévues par la note d'évaluation de novembre 2007 : petite faute 0,1 ; faute moyenne 0,2 ; faute grossière 0,3 ; chute 0,5.</p>
+    <p class="small"><a href="../applications.html">Toutes les applications</a></p>
+  </div>
+  <script src="../assets/outils.js"></script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>EPS Facile — éducation physique et sportive, Maroc.</span>
+    <span>Textes de référence : <a href="../bibliotheque.html">OP 2009 (collège) et OP 2007 (lycée)</a>.</span>
+    <span>Site statique, sans traceur ni cookie.</span>
+  </div>
+</footer>
+</body>
+</html>
