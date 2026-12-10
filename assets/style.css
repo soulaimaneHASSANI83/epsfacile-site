@@ -353,3 +353,5 @@ th:first-child,td:first-child{padding-left:16px}
 .notice{border-left:3px solid var(--accent);background:var(--accent-soft);padding:15px 17px;margin:28px 0 0}
 .notice p{margin:0 0 9px}
 .notice p:last-child{margin-bottom:0}
+.src-note{display:block;font:13px/1.5 var(--sans);color:var(--muted);margin-top:2px}
+.links li{margin-bottom:7px}
