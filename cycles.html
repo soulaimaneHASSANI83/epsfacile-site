@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cycles et fiches — EPS Facile</title>
+<meta name="description" content="Cinq cycles d&#x27;EPS de dix séances pour le collège et le lycée, avec le cadre officiel, les fiches de séance et l&#x27;évaluation sur 20.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">EPS <span>Facile</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="cycles.html" aria-current="page">Cycles et fiches</a>
+        <a href="applications.html">Applications</a>
+        <a href="bibliotheque.html">Bibliothèque</a>
+        <a href="articles.html">Articles</a>
+        <a href="memorandums.html">Mémorandums</a>
+        <a href="sport-scolaire.html">Sport scolaire</a>
+        <a href="videos.html">Vidéos</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+  <div class="wrap">
+    <p class="kicker">Cycles et fiches</p>
+    <h1>Cinq cycles prêts à être adaptés.</h1>
+    <p class="lead">Chaque cycle donne le cadre officiel dont il dépend, l'objectif terminal du cycle, les dix séances, une fiche de séance complète et la composition de la note sur 20.</p>
+    <div class="filters" role="group" aria-label="Filtrer les cycles">
+      <button type="button" data-filter="all" aria-pressed="true">Tous</button>
+      <button type="button" data-filter="college" aria-pressed="false">Collège</button>
+      <button type="button" data-filter="lycee" aria-pressed="false">Lycée</button>
+    </div>
+    <p class="count" id="count">5 cycles</p>
+    <ol class="cycles" id="liste">
+      <li data-cadre="college" data-famille="athle">
+        <a class="ct" href="cycles/course-duree.html">Course de durée</a>
+        <div class="cm">Collège · 1AC · Athlétisme · Module 1 — Coordination motrice et condition physique</div>
+        <p>Courir 1 000 m (garçons) ou 600 m (filles) sans arrêt, à une allure régulière, et abaisser son temps de la séance 1 à la séance 10.</p>
+        <a href="cycles/course-duree.html" class="small">Ouvrir le cycle</a>
+      </li>
+      <li data-cadre="lycee" data-famille="athle">
+        <a class="ct" href="cycles/demi-fond.html">Demi-fond</a>
+        <div class="cm">Lycée · TC · Athlétisme · Module 2 — Gestion de l'effort physique</div>
+        <p>Courir 1 000 m (garçons) ou 600 m (filles) en allure négative, en partant à une allure tenue jusqu'aux 200 derniers mètres, et abaisser son temps de référence de la séance 1 à la séance 10.</p>
+        <a href="cycles/demi-fond.html" class="small">Ouvrir le cycle</a>
+      </li>
+      <li data-cadre="college" data-famille="collectif">
+        <a class="ct" href="cycles/handball.html">Handball</a>
+        <div class="cm">Collège · 3AC · Sports collectifs (marquage-démarquage) · Module 6 — Mobilisation des ressources individuelles pour renforcer le projet du groupe</div>
+        <p>En match 5 contre 5 sur un terrain de 20 × 30 m, passer de l'attaque à la défense en moins de trois secondes et marquer au moins quatre buts par équipe.</p>
+        <a href="cycles/handball.html" class="small">Ouvrir le cycle</a>
+      </li>
+      <li data-cadre="lycee" data-famille="collectif">
+        <a class="ct" href="cycles/basketball.html">Basketball</a>
+        <div class="cm">Lycée · 1BAC · Sports collectifs (marquage-démarquage) · Module 4 — Engagement moteur et efficience sportive</div>
+        <p>En match 3 contre 3 sur demi-terrain, créer au moins deux situations de surnombre par période de cinq minutes et les convertir en tirs, en enchaînant passe et va à vitesse d'exécution.</p>
+        <a href="cycles/basketball.html" class="small">Ouvrir le cycle</a>
+      </li>
+      <li data-cadre="lycee" data-famille="gym">
+        <a class="ct" href="cycles/gymnastique-au-sol.html">Gymnastique au sol</a>
+        <div class="cm">Lycée · TC · Gymnastique · Module 1 — Équilibre moteur et intégration par le sport</div>
+        <p>Présenter devant le groupe classe un enchaînement de sept éléments (2A + 3B + 2C), sans chute ni hésitation, sur un tapis de 12 mètres, terminé par une posture d'arrêt tenue deux secondes.</p>
+        <a href="cycles/gymnastique-au-sol.html" class="small">Ouvrir le cycle</a>
+      </li>
+    </ol>
+    <p class="small">Les cycles sont des propositions d'enseignement. Ce qui relève du texte officiel est cité et référencé page par page ; le reste est un choix pédagogique, à ajuster à vos classes et à vos installations.</p>
+  </div>
+  <script>
+  (function(){
+    var btns = document.querySelectorAll('.filters button');
+    var items = document.querySelectorAll('#liste li');
+    var count = document.getElementById('count');
+    function apply(f){
+      var n = 0;
+      items.forEach(function(li){
+        var ok = (f === 'all') || li.getAttribute('data-cadre') === f;
+        li.style.display = ok ? '' : 'none';
+        if (ok) n++;
+      });
+      count.textContent = n + (n > 1 ? ' cycles' : ' cycle');
+    }
+    btns.forEach(function(b){
+      b.addEventListener('click', function(){
+        btns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+        apply(b.getAttribute('data-filter'));
+      });
+    });
+  })();
+  </script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>EPS Facile — éducation physique et sportive, Maroc.</span>
+    <span>Textes de référence : <a href="bibliotheque.html">OP 2009 (collège) et OP 2007 (lycée)</a>.</span>
+    <span>Site statique, sans traceur ni cookie.</span>
+  </div>
+</footer>
+</body>
+</html>
