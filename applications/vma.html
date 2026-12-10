@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VMA et allures d'entraînement — EPS Facile</title>
+<meta name="description" content="Calcul de la VMA à partir d&#x27;un demi-Cooper ou d&#x27;un Cooper, avec le tableau des allures de travail.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html">EPS <span>Facile</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="../cycles.html">Cycles et fiches</a>
+        <a href="../applications.html" aria-current="page">Applications</a>
+        <a href="../bibliotheque.html">Bibliothèque</a>
+        <a href="../articles.html">Articles</a>
+        <a href="../memorandums.html">Mémorandums</a>
+        <a href="../sport-scolaire.html">Sport scolaire</a>
+        <a href="../videos.html">Vidéos</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+
+  <div class="wrap">
+    <p class="kicker">Applications</p>
+    <h1>VMA et allures d'entraînement</h1>
+    <p class="lead">Un test de terrain, une VMA estimée, et les allures de travail qui en découlent.</p>
+    <section class="tool" id="vma">
+      <h2>VMA et allures d'entraînement</h2>
+      <p class="hint">À partir d'un test de terrain, estimation de la VMA puis allures de travail.</p>
+      <div class="field-row">
+        <div class="field">
+          <label for="test">Test</label>
+          <select id="test">
+            <option value="6">Demi-Cooper — course de 6 minutes</option>
+            <option value="12">Cooper — course de 12 minutes</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="dist">Distance parcourue (m)</label>
+          <input id="dist" type="number" min="200" max="5000" step="10" inputmode="numeric" placeholder="1400">
+        </div>
+      </div>
+      <div class="formula">
+        <code>VMA (km/h) = distance (m) ÷ 100</code> pour le test de 6 minutes ;
+        <code>VMA (km/h) = distance (m) ÷ 200</code> pour le test de 12 minutes.
+        Allure sur une distance D à p % de VMA : <code>temps = D ÷ (VMA × p)</code>.
+      </div>
+      <div class="out" id="vma-out" aria-live="polite">
+        <p class="small">Entrez une distance pour obtenir la VMA et le tableau des allures.</p>
+      </div>
+    </section>
+    <h2>Ce que cette application ne fait pas</h2>
+    <p>La VMA estimée par un test de terrain vaut ce que vaut le test : elle sert à fixer des allures de travail, pas à classer les élèves. Refaites le test dans les mêmes conditions pour suivre un progrès.</p>
+    <p class="small"><a href="../applications.html">Toutes les applications</a></p>
+  </div>
+  <script src="../assets/outils.js"></script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>EPS Facile — éducation physique et sportive, Maroc.</span>
+    <span>Textes de référence : <a href="../bibliotheque.html">OP 2009 (collège) et OP 2007 (lycée)</a>.</span>
+    <span>Site statique, sans traceur ni cookie.</span>
+  </div>
+</footer>
+</body>
+</html>
