@@ -17,11 +17,15 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://epsfacile.ma/applications.html</loc>
+    <loc>https://epsfacile.ma/eps-primaire.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://epsfacile.ma/eps-primaire.html</loc>
+    <loc>https://epsfacile.ma/eps-primaire/activites.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/applications.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
@@ -42,26 +46,6 @@
   </url>
   <url>
     <loc>https://epsfacile.ma/glossaire.html</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://epsfacile.ma/article-3.html</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://epsfacile.ma/article-2.html</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://epsfacile.ma/article-1.html</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://epsfacile.ma/article-4.html</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://epsfacile.ma/article-5.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
@@ -149,6 +133,26 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://epsfacile.ma/article-1.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/article-2.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/article-3.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/article-4.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/article-5.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://epsfacile.ma/cycles/basketball-3ac.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -173,7 +177,15 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://epsfacile.ma/cycles/gymnastique-1ac.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://epsfacile.ma/cycles/gymnastique-1bac.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/cycles/gymnastique-2ac.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
@@ -226,6 +238,46 @@
   </url>
   <url>
     <loc>https://epsfacile.ma/cycles/volley-ball-2bac.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-01.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-02.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-03.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-04.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-05.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-06.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-07.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-08.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-09.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://epsfacile.ma/eps-primaire/activite-10.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
