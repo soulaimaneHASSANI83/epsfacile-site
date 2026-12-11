@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcours Polyvalent — EPS au primaire</title>
+<meta name="description" content="Onze ateliers successifs sur 35 à 40 m, un passage individuel chronométré, deux secondes ajoutées par faute. Le parcours polyvalent du sport scolaire primaire, d'après le guide des compétitions 2026-2027, pages 69 à 72.">
+<link rel="canonical" href="https://epsfacile.ma/eps-primaire/parcours-polyvalent.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EPS Facile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Parcours Polyvalent — EPS au primaire">
+<meta property="og:description" content="Onze ateliers successifs sur 35 à 40 m, un passage individuel chronométré, deux secondes ajoutées par faute. Le parcours polyvalent du sport scolaire primaire, d'après le guide des compétitions 2026-2027.">
+<meta property="og:url" content="https://epsfacile.ma/eps-primaire/parcours-polyvalent.html">
+<meta property="og:image" content="https://epsfacile.ma/assets/img/1-og-epsfacile.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Parcours Polyvalent — EPS au primaire">
+<meta name="twitter:description" content="Onze ateliers successifs sur 35 à 40 m, un passage individuel chronométré, deux secondes ajoutées par faute.">
+<meta name="twitter:image" content="https://epsfacile.ma/assets/img/1-og-epsfacile.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.add("js");</script>
+<style>
+/* ---------- parcours polyvalent : figures et schéma, sans image pour le tracé ---------- */
+.pp-hero{margin:30px 0 8px;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;background:var(--paper);box-shadow:var(--sh-1)}
+.pp-hero img{display:block;width:100%;height:auto}
+.pp-hero figcaption{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5;padding:12px 16px;border-top:1px solid var(--rule-soft);background:var(--surface)}
+
+.pp-fig{margin:28px 0 8px;border:1px solid var(--rule);border-radius:var(--r);
+  background:linear-gradient(180deg,var(--surface) 0%,var(--surface-2) 100%);box-shadow:var(--sh-1);
+  padding:22px 20px 16px}
+.pp-fig figcaption{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5;margin:14px 0 0}
+.pp-track{position:relative;display:grid;grid-template-columns:repeat(11,1fr);margin:0;padding:0}
+.pp-track::before{content:"";position:absolute;left:5%;right:2%;top:46px;height:2px;background:var(--tint-2);z-index:1}
+.pp-track::after{content:"";position:absolute;right:0;top:41px;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid var(--ochre);z-index:1}
+.pp-st{display:grid;grid-template-rows:34px 26px auto;justify-items:center;text-align:center;position:relative}
+.pp-name{display:flex;align-items:flex-end;justify-content:center;font-family:var(--sans);font-size:11.5px;
+  line-height:1.25;color:var(--ink-2);padding:0 4px}
+.pp-n{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:var(--accent);color:#f6f1e6;font-family:var(--sans);font-size:12.5px;font-weight:600;
+  position:relative;z-index:2;box-shadow:0 0 0 4px var(--surface)}
+.pp-dim{font-family:var(--sans);font-size:11px;color:var(--muted);line-height:1.3;margin-top:8px;
+  padding:0 4px;font-variant-numeric:tabular-nums}
+.pp-scale{display:flex;align-items:center;gap:10px;margin:18px 0 0;font-family:var(--sans);font-size:11.5px;color:var(--muted)}
+.pp-scale span{white-space:nowrap}
+.pp-bar{flex:1;height:1px;background:var(--rule);position:relative}
+.pp-bar::before,.pp-bar::after{content:"";position:absolute;top:-4px;width:1px;height:9px;background:var(--rule)}
+.pp-bar::before{left:0}.pp-bar::after{right:0}
+
+.pp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:26px 0 34px}
+.pp-card{margin:0;background:linear-gradient(180deg,var(--surface) 0%,var(--surface-2) 100%);
+  border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-1)}
+.pp-card img{display:block;width:100%;height:auto;background:var(--paper);border-bottom:1px solid var(--rule-soft)}
+.pp-card figcaption{padding:11px 13px 13px;font-family:var(--sans);font-size:12.5px;line-height:1.45;color:var(--muted)}
+.pp-card b{display:block;font-size:14px;color:var(--ink);margin:2px 0}
+.pp-card .pp-k{display:block;font-size:11px;letter-spacing:.12em;color:var(--ochre);font-variant-numeric:tabular-nums}
+
+.pp-t th:nth-child(1),.pp-t td:nth-child(1){width:46px}
+.pp-t th:nth-child(2),.pp-t td:nth-child(2){width:23%}
+.pp-t th:nth-child(4),.pp-t td:nth-child(4){width:21%}
+.pp-t th:nth-child(5),.pp-t td:nth-child(5){width:92px}
+.pp-t .ar{display:block;font-size:14.5px;color:var(--muted);margin-top:3px;line-height:1.5}
+.pp-t .pen{font-family:var(--sans);font-size:13.5px;color:var(--ink-2)}
+.pp-m{font-family:var(--sans);font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+dl.defs dd .ar{display:inline-block;margin-inline-start:8px;color:var(--ink-2)}
+
+@media (max-width:1080px){.pp-grid{grid-template-columns:repeat(3,1fr)}}
+@media screen and (max-width:760px){
+  .pp-t thead{display:none}
+  .pp-t,.pp-t tbody{display:block}
+  .pp-t tbody tr{display:grid;grid-template-columns:32px 1fr;column-gap:0;row-gap:2px;
+    padding:14px 16px;border-bottom:1px solid var(--rule-soft)}
+  .pp-t tbody tr:last-child{border-bottom:0}
+  .pp-t tbody td{display:block;border:0;padding:0;width:auto}
+  .pp-t tbody td:nth-child(1),.pp-t tbody td:nth-child(2),.pp-t tbody td:nth-child(3),
+  .pp-t tbody td:nth-child(4),.pp-t tbody td:nth-child(5){width:auto}
+  .pp-t caption{display:block;width:100%;padding:14px 16px 0}
+  .pp-t tbody td:nth-child(2) .ar{text-align:left;margin-top:2px}
+  .pp-t tbody td:nth-child(1){grid-column:1;grid-row:1;font-family:var(--sans);font-size:13px;color:var(--ochre);font-weight:600;padding-top:2px}
+  .pp-t tbody td:nth-child(2){grid-column:2;grid-row:1}
+  .pp-t tbody td:nth-child(3){grid-column:2;grid-row:2;margin-top:6px}
+  .pp-t tbody td:nth-child(4){grid-column:2;grid-row:3;margin-top:4px}
+  .pp-t tbody td:nth-child(5){grid-column:2;grid-row:4;margin-top:4px}
+  .pp-t tbody td[data-label]::before{content:attr(data-label) " · ";font-family:var(--sans);font-size:12px;color:var(--muted)}
+  .pp-t tbody td[data-label="Sanction"]::before{content:"Sanction · "}
+  .pp-t tbody td[data-label="Sanction"]{color:var(--accent-dark);font-weight:600}
+  .pp-t2 thead{display:none}
+  .pp-t2,.pp-t2 tbody{display:block}
+  .pp-t2 tbody tr{display:block;padding:14px 16px;border-bottom:1px solid var(--rule-soft)}
+  .pp-t2 tbody tr:last-child{border-bottom:0}
+  .pp-t2 tbody td{display:block;border:0;padding:0;width:auto}
+  .pp-t2 tbody td:nth-child(3){margin-top:4px}
+}
+@media (max-width:760px){
+  .pp-track{grid-template-columns:1fr;padding:2px 0}
+  .pp-track::before{left:13px;right:auto;top:8px;bottom:8px;width:2px;height:auto}
+  .pp-track::after{display:none}
+  .pp-st{grid-template-columns:28px 1fr;grid-template-rows:auto auto;justify-items:start;text-align:left;column-gap:14px;padding:7px 0}
+  .pp-name{grid-area:1/2;display:block;font-size:14px;align-items:initial}
+  .pp-n{grid-area:1/1/3/2;align-self:center}
+  .pp-dim{grid-area:2/2;margin:2px 0 0;font-size:12.5px}
+  .pp-scale{display:none}
+  .pp-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .pp-fig{padding:18px 16px 14px}
+}
+@media print{
+  .pp-fig{box-shadow:none;padding:10px 0 6px}
+  .pp-hero{box-shadow:none}
+  .pp-grid{grid-template-columns:repeat(6,1fr);gap:8px}
+  .pp-card{box-shadow:none}
+  .pp-card figcaption{font-size:7pt;padding:4px 5px}
+  .pp-card b{font-size:8pt}
+  .pp-name{font-size:6.6pt}
+  .pp-dim{font-size:6.2pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-head">
+  <div class="head-in">
+    <input type="checkbox" id="navtog" class="nav-tog" aria-hidden="true" tabindex="-1">
+    <div class="head-top">
+      <a class="brand" href="../index.html">EPS <span>Facile</span></a>
+      <label for="navtog" class="nav-btn">Rubriques</label>
+      <nav class="nav-util" aria-label="Rubriques secondaires">
+        <a href="../eps-primaire.html">EPS au primaire</a>
+        <a href="../memorandums.html">Mémorandums</a>
+        <a href="../sport-scolaire.html">Sport scolaire</a>
+        <a href="../videos.html">Vidéos</a>
+        <a href="../eap-2026.html">EAP 2026</a>
+        <a href="../titularisation.html">Titularisation</a>
+      </nav>
+    </div>
+    <div class="head-nav">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="../cycles.html">Cycles et fiches</a>
+        <a href="../niveaux.html">Niveaux</a>
+        <a href="../applications.html">Applications</a>
+        <a href="../epstb.html">epsTB lycée</a>
+        <a href="../epstb-college.html">epsTB collège</a>
+        <a href="../bibliotheque.html">Bibliothèque</a>
+        <a href="../dossiers.html">Dossiers</a>
+        <a href="../textes-officiels.html">Textes officiels</a>
+        <a href="../liens-utiles.html">Liens utiles</a>
+        <a href="../articles.html">Articles</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="contenu">
+
+  <div class="shell">
+    <nav class="crumbs" aria-label="Fil d'Ariane">
+      <a href="../index.html">Accueil</a>
+      <span aria-hidden="true">›</span>
+      <a href="../eps-primaire.html">EPS au primaire</a>
+      <span aria-hidden="true">›</span>
+      <span>Parcours Polyvalent</span>
+    </nav>
+
+    <p class="kicker">Sport scolaire · primaire</p>
+    <h1>Le Parcours Polyvalent : onze ateliers, un seul chrono.</h1>
+    <p class="lead">Onze ateliers successifs sur 35 à 40 mètres, un passage individuel chronométré, et deux secondes ajoutées au chrono pour chaque faute. L'épreuve fait courir, sauter, lancer et ramper dans la même traversée. Cette page suit le guide des compétitions sportives scolaires 2026-2027, pages 69 à 72, sans rien y ajouter.</p>
+    <p class="actions"><a class="cta" href="#ateliers">Voir les onze ateliers</a><a class="cta secondaire" href="parcours-polyvalent-carte.html">La carte A5 à imprimer</a></p>
+
+    <figure class="pp-hero">
+      <img src="../assets/img/parcours/3-polyvalent-poster.png" width="1600" height="480" alt="Illustration : une cour d'école et onze ateliers alignés, du sprint à la roulade arrière et au tir au ballon, dessinés au trait vert et ocre.">
+      <figcaption>Les ateliers du parcours, dessinés en une seule ligne continue. Le tableau et le schéma ci-dessous en donnent l'ordre et les cotes.</figcaption>
+    </figure>
+
+    <div class="stats">
+      <div><b>11</b><span>ateliers successifs, en enchaînement continu</span></div>
+      <div><b>35 à 40 m</b><span>de long pour l'ensemble du parcours</span></div>
+      <div><b>+2 s</b><span>ajoutées au chrono par faute ou consigne non respectée</span></div>
+    </div>
+
+    <nav class="local" aria-label="Sommaire de la page">
+      <a href="#principe">Le principe</a>
+      <a href="#parcours">Le tracé</a>
+      <a href="#ateliers">Les onze ateliers</a>
+      <a href="#images">En images</a>
+      <a href="#notation">Le chrono et les pénalités</a>
+      <a href="#materiel">Le matériel</a>
+      <a href="#organisation">Organisation et sécurité</a>
+      <a href="#source">La source</a>
+    </nav>
+
+    <h2 id="principe">Le principe, en deux phrases</h2>
+    <p>Le guide range onze ateliers en une suite continue, sur 35 à 40 mètres. L'élève les traverse d'affilée, sans s'arrêter entre les ateliers, et c'est le temps qui classe.</p>
+    <p>Deux règles font le résultat. Le chrono général du parcours, d'abord. Puis les secondes ajoutées : chaque faute technique, ou non-respect des consignes d'un atelier, coûte deux secondes. Le guide ajoute que le meilleur résultat de l'élève est retenu, et non le dernier.</p>
+
+    <dl class="defs">
+      <dt>Intitulé</dt>
+      <dd>Parcours Polyvalent <span class="ar" lang="ar" dir="rtl">المطاف — سلك التعليم الابتدائي</span><span class="src">Titre du tableau de la page 73.</span></dd>
+      <dt>Texte</dt>
+      <dd>Guide technique des compétitions sportives scolaires, saison 2026-2027, Parcours Polyvalent.<span class="src">Pages 69 à 72.</span></dd>
+      <dt>Public</dt>
+      <dd>Écoles primaires publiques et privées, élèves de 6 à 12 ans, sans distinction de sexe.</dd>
+      <dt>Participation</dt>
+      <dd>Individuelle, dans le cadre d'équipes qui représentent les établissements.</dd>
+      <dt>Longueur</dt>
+      <dd>35 à 40 mètres pour l'ensemble du parcours.</dd>
+    </dl>
+
+    <div class="cite">
+      <p lang="ar" dir="rtl">يحتسب أي خطأ تقني، أو عدم احترام لتعليمات إحدى الورشات، على شكل عقوبة زمنية تضاف إلى التوقيت الإجمالي للمطاف، وذلك بإضافة ثانيتين (2 ث) عن كل مخالفة.</p>
+      <p class="src">Guide 2026-2027, p. 73 (texte arabe). Toute faute technique, ou non-respect des consignes d'un atelier, compte comme une pénalité de temps ajoutée au temps total du parcours : deux secondes par infraction.</p>
+    </div>
+
+    <h2 id="parcours">Le tracé</h2>
+    <p>Le schéma reprend la suite des onze ateliers et la longueur totale du parcours, dans l'ordre du tableau de la page 73, avec la cote de chaque atelier.</p>
+
+    <figure class="pp-fig">
+      <div class="pp-track">
+        <div class="pp-st"><span class="pp-name">Course</span><span class="pp-n">1</span><span class="pp-dim">30 m · chrono</span></div>
+        <div class="pp-st"><span class="pp-name">Lancers</span><span class="pp-n">2</span><span class="pp-dim">3 m · 3 balles</span></div>
+        <div class="pp-st"><span class="pp-name">Slalom</span><span class="pp-n">3</span><span class="pp-dim">6 plots · 1,5 m</span></div>
+        <div class="pp-st"><span class="pp-name">Équilibre</span><span class="pp-n">4</span><span class="pp-dim">5 m</span></div>
+        <div class="pp-st"><span class="pp-name">Roulade</span><span class="pp-n">5</span><span class="pp-dim">tapis</span></div>
+        <div class="pp-st"><span class="pp-name">Marelle</span><span class="pp-n">6</span><span class="pp-dim">1 ou 2 pieds</span></div>
+        <div class="pp-st"><span class="pp-name">Force</span><span class="pp-n">7</span><span class="pp-dim">1 kg · 3 zones</span></div>
+        <div class="pp-st"><span class="pp-name">Ramper</span><span class="pp-n">8</span><span class="pp-dim">3 m</span></div>
+        <div class="pp-st"><span class="pp-name">Haies</span><span class="pp-n">9</span><span class="pp-dim">6 haies</span></div>
+        <div class="pp-st"><span class="pp-name">Roul. arr.</span><span class="pp-n">10</span><span class="pp-dim">tapis</span></div>
+        <div class="pp-st"><span class="pp-name">Tir</span><span class="pp-n">11</span><span class="pp-dim">cerceau</span></div>
+      </div>
+      <div class="pp-scale"><span>0</span><span class="pp-bar"></span><span>35 à 40 m</span></div>
+      <figcaption>Schéma d'implantation : onze ateliers sur 35 à 40 mètres, dans le sens de la course et dans l'ordre du tableau de la page 73, avec la cote de chacun.</figcaption>
+    </figure>
+
+    <h2 id="ateliers">Les onze ateliers</h2>
+    <p>Chaque ligne suit le tableau de la page 73 : le nom de l'atelier, ce qu'il faut faire, le critère d'évaluation et la sanction. Les descriptifs reprennent le texte du guide, page 71, et son tableau de notation, page 72.</p>
+
+    <div class="table-wrap">
+      <table class="pp-t">
+        <caption>Les onze ateliers, dans l'ordre du tableau de la page 73.</caption>
+        <thead>
+          <tr><th scope="col">N°</th><th scope="col">Atelier</th><th scope="col">Ce qu'il faut faire</th><th scope="col">Critère d'évaluation</th><th scope="col">Sanction</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="pp-m">1</td>
+            <td><b>Course rapide (30 m)</b><span class="ar" lang="ar" dir="rtl">العدو السريع (30 م)</span></td>
+            <td data-label="À faire">Départ arrêté, parcours rectiligne sur 30 mètres.</td>
+            <td data-label="Critère">Chrono.</td>
+            <td class="pen" data-label="Sanction">Chrono</td>
+          </tr>
+          <tr>
+            <td class="pp-m">2</td>
+            <td><b>Lancers d'adresse</b><span class="ar" lang="ar" dir="rtl">رمي الدقة</span></td>
+            <td data-label="À faire">Trois balles à lancer dans un cerceau, à 3 mètres.</td>
+            <td data-label="Critère">Au moins une réussite sur trois.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">3</td>
+            <td><b>Slalom avec ballon</b><span class="ar" lang="ar" dir="rtl">الجري المتعرج بالكرة</span></td>
+            <td data-label="À faire">Slalomer entre six plots espacés de 1,5 m, en dribblant un ballon à la main.</td>
+            <td data-label="Critère">Sans faute.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">4</td>
+            <td><b>Équilibre</b><span class="ar" lang="ar" dir="rtl">التوازن</span></td>
+            <td data-label="À faire">Marcher sur une poutre basse ou une ligne tracée au sol, sur 5 mètres.</td>
+            <td data-label="Critère">Parcours non interrompu.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">5</td>
+            <td><b>Roulade avant</b><span class="ar" lang="ar" dir="rtl">الدحرجة الأمامية</span></td>
+            <td data-label="À faire">Roulade avant sur tapis homologué, ou roulade latérale pour les plus jeunes.</td>
+            <td data-label="Critère">Exécutée ou non.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">6</td>
+            <td><b>La marelle</b><span class="ar" lang="ar" dir="rtl">لعبة الحجلة (الماريل)</span></td>
+            <td data-label="À faire">Réaliser le parcours tracé au sol en respectant les appuis, un pied ou deux selon le schéma, sans sortir des cases ni interrompre le parcours.</td>
+            <td data-label="Critère">Les appuis demandés sont respectés.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">7</td>
+            <td><b>Force fonctionnelle</b><span class="ar" lang="ar" dir="rtl">القوة الوظيفية</span></td>
+            <td data-label="À faire">Lancer un medicine-ball léger, 1 kg au maximum selon l'âge, le plus loin possible.</td>
+            <td data-label="Critère">Atteinte de la ligne de 3 m, selon l'âge.</td>
+            <td class="pen" data-label="Sanction">+2 s à 1 m<br>+1 s à 2 m<br>0 s à 3 m</td>
+          </tr>
+          <tr>
+            <td class="pp-m">8</td>
+            <td><b>Ramper sous obstacle</b><span class="ar" lang="ar" dir="rtl">الزحف تحت حاجز</span></td>
+            <td data-label="À faire">Ramper sous un filet, une barre basse ou un tunnel, sur 3 mètres.</td>
+            <td data-label="Critère">Sans arrêt.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">9</td>
+            <td><b>Course et franchissement de haies</b><span class="ar" lang="ar" dir="rtl">تجاوز الحواجز</span></td>
+            <td data-label="À faire">Six haies basses, franchies proprement en conservant un rythme régulier.</td>
+            <td data-label="Critère">Sans chute.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">10</td>
+            <td><b>Roulade arrière</b><span class="ar" lang="ar" dir="rtl">الدحرجة الخلفية</span></td>
+            <td data-label="À faire">Roulade arrière ou latérale.</td>
+            <td data-label="Critère">Exécutée correctement.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+          <tr>
+            <td class="pp-m">11</td>
+            <td><b>Tir précis au ballon</b><span class="ar" lang="ar" dir="rtl">التسديد الدقيق بالكرة</span></td>
+            <td data-label="À faire">Tirer un ballon de football dans un cerceau posé au sol ou légèrement relevé.</td>
+            <td data-label="Critère">Réussite.</td>
+            <td class="pen" data-label="Sanction">+2 s</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+
+
+    <h2 id="images">Les ateliers en images</h2>
+    <p>Une image par atelier, pour reconnaître le dispositif d'un coup d'œil. Ce sont des dessins, pas des photos de séance : ils montrent le geste attendu et le matériel, sans décrire une installation réelle.</p>
+
+    <div class="pp-grid">
+      <figure class="pp-card"><img src="../assets/img/parcours/4-atelier-01-course.png" width="640" height="640" alt="Dessin : un enfant court sur une piste rectiligne entre deux plots." loading="lazy"><figcaption><span class="pp-k">01</span><b>Course rapide</b>30 m, départ arrêté, chrono</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/5-atelier-02-lancers.png" width="640" height="640" alt="Dessin : un enfant lance une balle vers un cerceau posé debout à trois mètres." loading="lazy"><figcaption><span class="pp-k">02</span><b>Lancers d'adresse</b>3 balles, cerceau à 3 m</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/6-atelier-03-slalom.png" width="640" height="640" alt="Dessin : un enfant dribble un ballon à la main entre six plots." loading="lazy"><figcaption><span class="pp-k">03</span><b>Slalom</b>6 plots espacés de 1,5 m</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/2-atelier-04-equilibre.png" width="640" height="640" alt="Dessin : un enfant marche sur une poutre basse, bras écartés." loading="lazy"><figcaption><span class="pp-k">04</span><b>Équilibre</b>Poutre ou ligne au sol, 5 m</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/7-atelier-05-roulade.png" width="640" height="640" alt="Dessin : un enfant fait une roulade avant sur un tapis." loading="lazy"><figcaption><span class="pp-k">05</span><b>Roulade avant</b>Tapis, exécutée ou non</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/11-atelier-06-marelle.png" width="640" height="640" alt="Dessin : un enfant saute à cloche-pied sur une marelle tracée au sol." loading="lazy"><figcaption><span class="pp-k">06</span><b>La marelle</b>Appuis d'un pied ou des deux</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/9-atelier-07-force.png" width="640" height="640" alt="Dessin : un enfant lance un medicine-ball au-delà de trois lignes tracées au sol." loading="lazy"><figcaption><span class="pp-k">07</span><b>Force fonctionnelle</b>1 kg maximum, zones 1-2-3 m</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/10-atelier-08-ramper.png" width="640" height="640" alt="Dessin : un enfant rampe sous un filet tendu près du sol." loading="lazy"><figcaption><span class="pp-k">08</span><b>Ramper</b>Sous filet ou barre basse, 3 m</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/12-atelier-09-haies.png" width="640" height="640" alt="Dessin : un enfant franchit une série de haies basses." loading="lazy"><figcaption><span class="pp-k">09</span><b>Haies</b>6 haies basses, sans chute</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/13-atelier-10-roulade-arriere.png" width="640" height="640" alt="Dessin : un enfant fait une roulade arrière sur un tapis." loading="lazy"><figcaption><span class="pp-k">10</span><b>Roulade arrière</b>Tapis, exécutée correctement</figcaption></figure>
+      <figure class="pp-card"><img src="../assets/img/parcours/14-atelier-11-tir.png" width="640" height="640" alt="Dessin : un enfant tire un ballon vers un cerceau posé au sol." loading="lazy"><figcaption><span class="pp-k">11</span><b>Tir précis</b>Ballon dans un cerceau au sol</figcaption></figure>
+    </div>
+
+    <h2 id="notation">Le chrono et les pénalités</h2>
+    <p>Le système d'évaluation se base sur le chrono général du parcours : chaque faute, ou non-respect des directives de l'atelier, est sanctionné par un ajout de deux secondes. Le lancer de medicine-ball est le seul atelier dont la pénalité est graduée.</p>
+
+    <div class="table-wrap">
+      <table class="pp-t2">
+        <caption>Ce qui compte dans le temps final.</caption>
+        <thead><tr><th scope="col">Ce qui compte</th><th scope="col">La règle</th><th scope="col">Page</th></tr></thead>
+        <tbody>
+          <tr><td><b>Le chrono général</b></td><td>Le système d'évaluation se base sur le chrono général du parcours.</td><td class="pp-m">p. 72</td></tr>
+          <tr><td><b>Une faute, une consigne non respectée</b></td><td>Deux secondes ajoutées au chrono général, par faute.</td><td class="pp-m">p. 72 et 73</td></tr>
+          <tr><td><b>Le lancer de medicine-ball</b></td><td>Trois zones : 1 m = +2 s, 2 m = +1 s, 3 m = 0 s.</td><td class="pp-m">p. 71</td></tr>
+          <tr><td><b>Le lancer d'adresse</b></td><td>Trois essais, une réussite sur trois suffit.</td><td class="pp-m">p. 72</td></tr>
+          <tr><td><b>Les essais de l'élève</b></td><td>Trois essais accordés à chaque élève, le meilleur résultat est retenu.</td><td class="pp-m">p. 73</td></tr>
+          <tr><td><b>La course de 30 m</b></td><td>Le chrono est la mesure de l'atelier ; il n'y a pas de sanction en plus.</td><td class="pp-m">p. 72</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="materiel">Le matériel minimum</h2>
+    <p>Le guide donne une liste de matériel minimum, sans quantités par atelier.</p>
+    <ul class="tight">
+      <li>12 à 16 plots.</li>
+      <li>6 cerceaux.</li>
+      <li>Ballons souples ou ballons mousse.</li>
+      <li>2 tapis EPS.</li>
+      <li>Filet ou barre basse.</li>
+      <li>Poutre basse ou ligne tracée au sol.</li>
+      <li>Cible de tir.</li>
+      <li>Chronomètres.</li>
+      <li>Rubans de délimitation.</li>
+      <li>Sifflets et dossards.</li>
+    </ul>
+
+    <h2 id="organisation">Organisation, arbitrage et sécurité</h2>
+    <p>Une équipe de dix élèves passe en vingt minutes environ. Le guide prévoit un juge par atelier au minimum, un responsable de parcours et un assistant sécurité.</p>
+    <ul>
+      <li>Passage individuel, chronométré, sans arrêt entre les ateliers.</li>
+      <li>Durée moyenne par élève : 1 min 30 à 2 min.</li>
+      <li>Durée totale : une équipe de 10 élèves passe en ± 20 minutes ; la durée d'une compétition complète varie selon le nombre d'établissements.</li>
+      <li>Arbitrage : 1 juge par atelier minimum, 1 responsable de parcours et 1 assistant sécurité.</li>
+    </ul>
+
+    <div class="panel">
+      <div class="cite">
+        <p lang="ar" dir="rtl">ملاحظة: ضرورة التأكد من التغطية الطبية اللازمة قبل إجراء البطولات وظروف السلامة العامة</p>
+        <p class="src">Note du guide, p. 72. S'assurer de la couverture médicale nécessaire avant l'épreuve, et des conditions de sécurité générale.</p>
+      </div>
+    </div>
+
+    <h2 id="carte">La carte A5 à imprimer</h2>
+    <p>Une carte tient sur une feuille A5 : les onze ateliers avec leurs cotes, la règle des deux secondes, le matériel et la ligne de sécurité. Elle s'imprime depuis le navigateur, sans compte et sans installation.</p>
+    <p class="actions"><a class="cta" href="parcours-polyvalent-carte.html">Ouvrir la carte A5</a></p>
+
+    <h2 id="source">La source</h2>
+    <p>Guide technique des compétitions sportives scolaires, saison 2026-2027, Parcours Polyvalent.</p>
+    <ul>
+      <li>Page 70 : la compétition et la liste des activités (arabe).</li>
+      <li>Page 71 : finalités, public, organisation générale, descriptif des ateliers, matériel minimum (français).</li>
+      <li>Page 72 : système d'évaluation, tableau des sanctions, note de sécurité (français et arabe).</li>
+      <li>Page 73 : tableau de synthèse des ateliers (arabe).</li>
+    </ul>
+    <p class="small">Document de travail, à utiliser à côté du guide et non à sa place.</p>
+
+    <div class="next">
+      <a href="../eps-primaire.html">← EPS au primaire</a>
+      <a href="parcours-polyvalent-carte.html">La carte A5 →</a>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="shell">
+    <div>
+      <div class="brand">EPS <span>Facile</span></div>
+      <p>Cycles, fiches de séance et outils de notation pour l'EPS au primaire, au collège et au lycée, au Maroc.</p>
+    </div>
+    <div>
+      <h2>Le site</h2>
+      <ul>
+        <li><a href="../cycles.html">Cycles et fiches</a></li>
+        <li><a href="../applications.html">Applications</a></li>
+        <li><a href="../bibliotheque.html">Bibliothèque</a></li>
+        <li><a href="../articles.html">Articles</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Textes de référence</h2>
+      <ul>
+        <li><a href="../bibliotheque.html">OP 2009 — collège</a></li>
+        <li><a href="../bibliotheque.html">OP 2007 — lycée</a></li>
+        <li><a href="../memorandums.html">Mémorandums ministériels</a></li>
+      </ul>
+    </div>
+    <div class="foot-legal">
+      <span>EPS Facile — éducation physique et sportive, Maroc.</span>
+      <span>Site statique, sans traceur ni cookie.</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/ui.js" defer></script>
+</body>
+</html>
