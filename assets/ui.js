@@ -50,4 +50,29 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
     b.addEventListener('click', function () { window.print(); });
   });
+  /* 4 - lien Recherche dans l'en-tete, sur toutes les pages */
+  var navUtil = document.querySelector('.nav-util');
+  if (navUtil && !navUtil.querySelector('a[href$="recherche.html"]')) {
+    var sc = document.currentScript || document.querySelector('script[src$="ui.js"]');
+    var base = '';
+    if (sc && sc.src) base = sc.src.replace(/assets\/ui\.js.*$/, '');
+    var sa = document.createElement('a');
+    sa.href = base + 'recherche.html';
+    sa.textContent = 'Recherche';
+    navUtil.insertBefore(sa, navUtil.firstChild);
+  }
+
+  /* 5 - champ de recherche compact, a la fin de la meme rangee */
+  if (navUtil && !navUtil.querySelector('.nav-search')) {
+    var sc2 = document.currentScript || document.querySelector('script[src$="ui.js"]');
+    var base2 = '';
+    if (sc2 && sc2.src) base2 = sc2.src.replace(/assets\/ui\.js.*$/, '');
+    var wrap = document.createElement('div');
+    wrap.className = 'nav-search';
+    wrap.innerHTML = '<form role="search" action="' + base2 + 'recherche.html" method="get">' +
+      '<input id="navq" name="q" type="search" placeholder="Rechercher" autocomplete="off" spellcheck="false" aria-label="Rechercher dans le site">' +
+      '<button type="submit" aria-label="Chercher"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.6" fill="none" stroke="currentColor" stroke-width="1.8"/><line x1="12.9" y1="12.9" x2="17" y2="17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>' +
+      '</form>';
+    navUtil.appendChild(wrap);
+  }
 })();
