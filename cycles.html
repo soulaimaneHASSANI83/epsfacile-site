@@ -59,7 +59,7 @@
 
   <div class="shell">
     <p class="kicker">Cycles et fiches</p>
-    <h1>Vingt-neuf cycles prêts à être adaptés.</h1>
+    <h1>Trente cycles prêts à être adaptés.</h1>
     <p class="lead">Chaque cycle donne le cadre officiel dont il dépend, l'objectif terminal du cycle, les dix séances, une fiche de séance complète et la composition de la note sur 20.</p>
     <p>Les modules et les compétences de chaque niveau sont sur la page <a href="niveaux.html">Niveaux</a>.</p>
     <div class="filters" role="group" aria-label="Filtrer les cycles">
@@ -67,7 +67,7 @@
       <button type="button" data-filter="college" aria-pressed="false">Collège</button>
       <button type="button" data-filter="lycee" aria-pressed="false">Lycée</button>
     </div>
-    <p class="count" id="count">29 cycles</p>
+    <p class="count" id="count">30 cycles</p>
     <ol class="cycles" id="liste">
       <li data-cadre="college" data-famille="athle">
         <a class="ct" href="cycles/course-duree.html">Course de durée</a>
@@ -242,6 +242,14 @@
         <div class="cm">Collège · 3AC · Sports collectifs, jeux de renvoi · Module 6 · Mobilisation des ressources individuelles pour renforcer le projet du groupe</div>
         <p>En match 4 contre 4 sur un terrain de 12 × 6 m, défendre sa zone, orienter la balle vers la zone avant puis la renvoyer, et tenir un projet d'équipe annoncé avant le match.</p>
         <a href="cycles/volley-ball-3ac.html" class="small">Ouvrir le cycle</a>
+      </li>
+<!-- Une carte à insérer dans cycles.html.
+     Compteur : grep -c '<li data-cadre' cycles.html  -> N avant insertion, N + 1 après. -->
+      <li data-cadre="college" data-famille="athle">
+        <a class="ct" href="cycles/course-duree-2ac.html">Course de durée — 2AC</a>
+        <div class="cm">Collège · 2AC · Athlétisme · Module 4 · Adaptation des réponses motrices en fonction des changements des situations</div>
+        <p>Courir 1000 m (garçons) ou 600 m (filles) à allure régulière, sans marcher, et améliorer son temps de référence d'au moins 5 % entre la séance 1 et la séance 10.</p>
+        <a href="cycles/course-duree-2ac.html" class="small">Ouvrir le cycle</a>
       </li>
 </ol>
     <p class="small">Les cycles sont des propositions d'enseignement. Ce qui relève du texte officiel est cité et référencé page par page ; le reste est un choix pédagogique, à ajuster à vos classes et à vos installations.</p>
