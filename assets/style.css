@@ -548,3 +548,40 @@ html.js [data-rv].rv-in{opacity:1;transform:none}
   .qr-block .qr-svg{width:6cm;height:6cm;padding:0;border:0;background:#fff}
   .qr-block figcaption{margin-top:6pt;color:#000}
 }
+
+/* ---------- video : miniature cliquable, lecteur charge au clic ---------- */
+.yt{margin:0}
+.yt-btn{
+  display:block;width:100%;padding:0;border:1px solid var(--rule);border-radius:var(--r);
+  overflow:hidden;background:#101010;cursor:pointer;position:relative;line-height:0;
+  box-shadow:var(--sh-1);transition:border-color var(--t2) var(--ease),box-shadow var(--t2) var(--ease)
+}
+.yt-btn:hover{border-color:var(--tint-2);box-shadow:var(--sh-2)}
+.yt-btn img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left center}
+.yt-btn::before{
+  content:"";position:absolute;z-index:1;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;
+  border-radius:50%;background:rgba(43,87,72,.92);transition:background var(--t2) var(--ease)
+}
+.yt-btn::after{
+  content:"";position:absolute;z-index:2;left:50%;top:50%;width:0;height:0;
+  transform:translate(-40%,-50%);
+  border-left:20px solid #f6f1e6;border-top:13px solid transparent;border-bottom:13px solid transparent
+}
+.yt-btn:hover::before{background:rgba(31,64,52,.96)}
+.yt-frame,.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:var(--r);background:#101010}
+.yt-cap{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5;margin:12px 0 0}
+.yt-cap b{display:block;font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--ink);margin:0 0 3px;line-height:1.4}
+.pp-video{max-width:860px;margin:6px 0 40px}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px;margin:26px 0 0;max-width:900px}
+.vid{
+  background:linear-gradient(180deg,var(--surface) 0%,var(--surface-2) 100%);
+  border:1px solid var(--rule);border-radius:var(--r);padding:14px 14px 20px;box-shadow:var(--sh-1)
+}
+.vid h3{font-size:18px;margin:16px 0 4px;line-height:1.3}
+.vid h3 a{border-bottom:0}
+.vid .yt-cap{margin:0 0 10px}
+.vid p{font-size:15px;line-height:1.55;color:var(--ink-2);margin:0}
+@media (max-width:760px){
+  .yt-btn::before{width:58px;height:58px;margin:-29px 0 0 -29px}
+  .yt-btn::after{border-left:16px solid #f6f1e6;border-top:10px solid transparent;border-bottom:10px solid transparent}
+}
