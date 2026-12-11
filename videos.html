@@ -61,10 +61,22 @@
   <div class="shell">
     <p class="kicker">Vidéos</p>
     <h1>La chaîne, sans lecture automatique.</h1>
-    <p class="lead">Les vidéos d'EPS sont sur la chaîne YouTube @epsfacile. Cette page ne les intègre pas encore : rien ne se charge sans que vous l'ayez demandé, et la page reste légère sur une connexion faible.</p>
+    <p class="lead">Les vidéos d'EPS sont sur la chaîne YouTube @epsfacile. Chaque vidéo s'affiche ici sous forme de miniature : le lecteur ne se charge que si vous cliquez, et rien ne s'ouvre tout seul.</p>
     <p><a href="https://www.youtube.com/@epsfacile">Ouvrir la chaîne @epsfacile sur YouTube</a></p>
-    <h2>Ce qui viendra ici</h2>
-    <p>Une sélection par thème, avec la durée et le niveau concerné, et le lien vers la vidéo. Tant que cette sélection n'est pas arrêtée, la page renvoie simplement à la chaîne.</p>
+    <h2>La vidéo</h2>
+    <div class="vids">
+      <article class="vid">
+        <div class="yt" data-yt="PvRbNUpriQs" data-yt-title="Parcours Polyvalent : 11 ateliers chronométrés | Guide technique 2026-2027">
+          <button class="yt-btn" type="button" aria-label="Lire la vidéo : Parcours Polyvalent, 11 ateliers chronométrés, 1 min 33">
+            <img src="assets/img/parcours/3-polyvalent-poster.png" width="1600" height="480" alt="Illustration : la cour de l'école et les onze ateliers du parcours polyvalent" loading="lazy">
+          </button>
+        </div>
+        <h3><a href="eps-primaire/parcours-polyvalent.html">Parcours Polyvalent : 11 ateliers chronométrés</a></h3>
+        <p class="yt-cap">1 min 33 · Sport scolaire, primaire</p>
+        <p>Onze ateliers enchaînés sur 35 à 40 mètres, un chrono, deux secondes par faute. La page du parcours donne le tableau complet et la carte A5 à imprimer.</p>
+      </article>
+    </div>
+    <p class="small">La sélection par thème, avec la durée et le niveau, viendra au fur et à mesure des publications de la chaîne.</p>
   </div>
 </main>
 <footer class="site-foot">
@@ -97,5 +109,6 @@
   </div>
 </footer>
 <script src="assets/ui.js" defer></script>
+<script src="assets/video.js" defer></script>
 </body>
 </html>
