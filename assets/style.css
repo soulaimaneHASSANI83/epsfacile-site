@@ -517,7 +517,11 @@ html.js [data-rv].rv-in{opacity:1;transform:none}
   h3,h4{page-break-after:avoid}
   p,li,dd{orphans:3;widows:3}
   .tool,.panel,.table-wrap{border:0;box-shadow:none;padding:0;background:#fff}
+  .table-wrap{overflow:visible}
   table{font-size:9pt}
+  .table-wrap table{table-layout:fixed;width:100%;font-size:7.6pt}
+  .table-wrap th,.table-wrap td{padding:3.5pt 4pt;overflow-wrap:break-word;word-break:normal;hyphens:auto}
+  .table-wrap th{font-size:7pt;letter-spacing:0}
   tr{page-break-inside:avoid}
   th{background:#fff;border-bottom:1pt solid #000}
   a{color:inherit;border:0}
