@@ -148,10 +148,37 @@
     box = null;
   }
 
+  /* Refus : on efface aussi les cookies Google déjà posés sur ce site. */
+  function clearGoogleCookies() {
+    var prefixes = ['_ga', '_gid', '_gat', '_gcl', '_gads'];
+    var names = document.cookie.split(';').map(function (c) {
+      return c.split('=')[0].trim();
+    }).filter(function (n) {
+      if (!n) return false;
+      for (var i = 0; i < prefixes.length; i++) {
+        if (n.indexOf(prefixes[i]) === 0) return true;
+      }
+      return false;
+    });
+    var host = location.hostname;
+    var domains = ['', ';domain=' + host];
+    var parts = host.split('.');
+    if (parts.length > 1) domains.push(';domain=.' + parts.slice(-2).join('.'));
+    names.forEach(function (n) {
+      domains.forEach(function (d) {
+        document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d;
+      });
+    });
+  }
+
   function choose(choice) {
     save(choice);
-    if (choice === 'granted') grant();
-    else gtag('consent', 'update', DENIED);
+    if (choice === 'granted') {
+      grant();
+    } else {
+      gtag('consent', 'update', DENIED);
+      clearGoogleCookies();
+    }
     hideBanner();
   }
 
