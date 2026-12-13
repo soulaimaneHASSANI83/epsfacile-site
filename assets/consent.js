@@ -85,8 +85,14 @@
   }
 
   function grant() {
+    window['ga-disable-' + ID] = false;
     gtag('consent', 'update', GRANTED);
     loadTag();
+  }
+
+  /* Drapeau officiel de désactivation de Google Analytics pour cette propriété. */
+  function disableGa() {
+    window['ga-disable-' + ID] = true;
   }
 
   /* --- bannière --- */
@@ -176,8 +182,10 @@
     if (choice === 'granted') {
       grant();
     } else {
+      disableGa();
       gtag('consent', 'update', DENIED);
       clearGoogleCookies();
+      setTimeout(clearGoogleCookies, 900);
     }
     hideBanner();
   }
@@ -188,7 +196,9 @@
   if (saved && saved.choice === 'granted') {
     grant();
   } else if (saved && saved.choice === 'denied') {
+    disableGa();
     gtag('consent', 'update', DENIED);
+    clearGoogleCookies();
   } else if (!isEEA()) {
     grant(); /* hors EEE/RU/CH : mesure active, sans bannière */
   } else {
