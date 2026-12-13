@@ -614,3 +614,7 @@ html.js [data-rv].rv-in{opacity:1;transform:none}
   .nav-search input[type="search"]{width:100%;height:40px;font-size:16px}
   .nav-search button{height:38px;width:38px}
 }
+
+/* ---------- marque : logo dans l'en-tête ---------- */
+.brand-mark{width:34px;height:34px;flex:0 0 auto;display:block}
+@media (max-width:760px){.brand-mark{width:30px;height:30px}}
