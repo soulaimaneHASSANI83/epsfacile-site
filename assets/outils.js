@@ -97,6 +97,12 @@
       });
       list.forEach(function(c){ max += c.max; });
       var html;
+      var manual = document.getElementById('athle-manual');
+      if (manual && famSel.value === 'athle' && !manual.checked && !document.getElementById('c0').value) {
+        noteOut.innerHTML = '<p>Note : <span class="big">—/' + max + '</span></p>'
+          + '<p class="small">Sélectionnez une épreuve et renseignez la performance pour calculer la note.</p>';
+        return;
+      }
       if (!saisi) {
         html = '<p>Note : <span class="big">—/' + max + '</span></p>'
           + '<p class="small">Entrez chaque composante : les maxima de la grille choisie sont rappelés à côté de chaque champ et repris dans le tableau.</p>';
