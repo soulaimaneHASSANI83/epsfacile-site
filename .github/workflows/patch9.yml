@@ -1,0 +1,23 @@
+name: patch9
+on:
+  push:
+    branches: [main]
+jobs:
+  publish:
+    if: contains(github.event.head_commit.message, 'RUN-PATCH9')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: appliquer
+        run: |
+          unzip -o 1-payload9.zip -d .
+          rm -f 1-payload9.zip .github/workflows/patch9.yml
+      - name: committer
+        run: |
+          git config user.name "epsfacile-publisher"
+          git config user.email "contact@epsfacile.ma"
+          git add -A
+          git diff --cached --quiet && echo "rien a committer" || git commit -m "Pages primaire: badge QR sur chaque carte"
+          git push
