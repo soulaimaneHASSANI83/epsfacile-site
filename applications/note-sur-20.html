@@ -24,6 +24,18 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="../assets/style.css">
 <script>document.documentElement.classList.add("js");</script>
+<style>
+  .athle-raw{border:1px solid var(--rule);border-radius:var(--r-s);min-width:0;margin:0 0 22px;padding:12px 16px 14px;font-family:var(--sans)}
+  .athle-raw legend{font-weight:700;padding:0 6px;color:var(--ink)}
+  .athle-raw .field-row{gap:12px 16px;align-items:start;margin-bottom:6px}
+  .athle-raw .field{flex:1 1 160px;min-width:0}
+  .athle-raw .field input,.athle-raw .field select{min-width:0;width:100%;box-sizing:border-box}
+  .athle-raw p{margin:6px 0}
+  .athle-raw p:empty{display:none}
+  #note .formule-src{display:block;margin-top:4px}
+  #note .with-max{display:flex;align-items:center;gap:8px}
+  .athle-manual{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;cursor:pointer}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -90,6 +102,28 @@
           </select>
         </div>
       </div>
+      <fieldset id="athle-raw" class="athle-raw" hidden>
+        <legend>Performance brute</legend>
+        <div class="field-row">
+          <div class="field">
+            <label for="athle-sexe">Sexe</label>
+            <select id="athle-sexe"><option value="">Choisir</option><option value="G">Garçons</option><option value="F">Filles</option></select>
+          </div>
+          <div class="field">
+            <label for="athle-aps">APS (obligatoire)</label>
+            <select id="athle-aps" required disabled><option value="">Choisir une épreuve</option></select>
+          </div>
+          <div class="field">
+            <label for="athle-perf">Performance</label>
+            <input id="athle-perf" type="text" inputmode="decimal" autocomplete="off" disabled aria-describedby="athle-format athle-rule">
+            <small id="athle-format">Choisissez d'abord le sexe et l'épreuve.</small>
+          </div>
+        </div>
+        <p id="athle-rule" class="small">Entre deux paliers, on retient la note du palier le moins exigeant.</p>
+        <p id="athle-result" class="small" aria-live="polite"></p>
+        <p class="small"><a id="athle-ref" hidden>Voir le tableau de référence (PDF)</a></p>
+        <label class="athle-manual"><input type="checkbox" id="athle-manual"> Saisir la note directement</label>
+      </fieldset>
       <div id="champs"></div>
       <div class="formula" id="formule"></div>
       <div class="out" id="note-out" aria-live="polite"></div>
@@ -118,13 +152,15 @@
     </ul>
     <p class="small">Source : note ministérielle n° 189 du 13 décembre 2010, texte arabe, traduit ici. Les pages citées sont celles du document.</p>
 
-    <h2>Ce que cette application ne fait pas</h2>
-    <p>Le calcul additionne les composantes ; il ne remplace pas le barème. La note de capacité en athlétisme se lit dans le barème officiel, qui donne la valeur de la performance réalisée : annexe 3 des orientations pédagogiques du lycée ; au collège, annexe 2 de la note 189 du 13 décembre 2010 (p. 10), où la performance est notée sur 6 et non sur 20. De même, la note d'exécution en gymnastique suit les déductions prévues par la note d'évaluation de novembre 2007 : petite faute 0,1 ; faute moyenne 0,2 ; faute grossière 0,3 ; chute 0,5.</p>
+    <h2>Comment la capacité sportive est calculée</h2>
+    <p>En athlétisme, choisissez le sexe et l'épreuve, puis entrez le temps ou la distance. La note de capacité est calculée à partir des tableaux de l'annexe 3 des orientations pédagogiques. Vous pouvez aussi saisir directement la note. En sports collectifs et en gymnastique, les notes restent à saisir manuellement.</p>
+    <p>La note d'exécution en gymnastique suit les déductions prévues par la note d'évaluation de novembre 2007 : petite faute 0,1 ; faute moyenne 0,2 ; faute grossière 0,3 ; chute 0,5.</p>
     <h2>Document à imprimer</h2>
     <p><a href="../documents/outils-notation.pdf">Boîte à outils de notation (PDF, 8 pages, 279 Ko)</a> : les barèmes d'athlétisme du temps vers la note, une fiche de calcul, et les feuilles et grilles de gymnastique et de sports collectifs à photocopier. <span class="small">Document de travail, non officiel.</span></p>
     <p class="small"><a href="../applications.html">Toutes les applications</a></p>
   </div>
   <script src="../assets/outils.js"></script>
+  <script src="../assets/note-athle.js"></script>
 </main>
 <footer class="site-foot">
   <div class="shell">
