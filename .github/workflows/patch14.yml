@@ -1,0 +1,23 @@
+name: patch14
+on:
+  push:
+    branches: [main]
+jobs:
+  publish:
+    if: contains(github.event.head_commit.message, 'RUN-PATCH14')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: appliquer
+        run: |
+          unzip -o 4-payload14.zip -d .
+          rm -f 4-payload14.zip .github/workflows/patch14.yml
+      - name: committer
+        run: |
+          git config user.name "epsfacile-publisher"
+          git config user.email "contact@epsfacile.ma"
+          git add -A
+          git diff --cached --quiet && echo "rien a committer" || git commit -m "consentement: desactivation GA et purge des cookies au refus"
+          git push
