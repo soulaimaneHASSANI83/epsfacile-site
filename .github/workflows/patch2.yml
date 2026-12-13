@@ -1,0 +1,23 @@
+name: patch2
+on:
+  push:
+    branches: [main]
+jobs:
+  patch:
+    if: contains(github.event.head_commit.message, 'RUN-PATCH2')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: apply
+        run: |
+          echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBZGQgYSBzY3JvbGwgYWZmb3JkYW5jZSB0byB0aGUgZXBzVEIgdGFiIHN0cmlwIG9uIG5hcnJvdyBzY3JlZW5zLiIiIgppbXBvcnQgcmUsIHN5cwpST09UID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAnLicKUlVMRSA9ICgnPHN0eWxlPi8qIHJlcGVyYWdlIDogbGUgYmFuZGVhdSBkIG9uZ2xldHMgZGVmaWxlIGhvcml6b250YWxlbWVudCBzdXIgcGV0aXQgZWNyYW4gKi9cbicKICAgICAgICAnQG1lZGlhKG1heC13aWR0aDo3MDBweCl7bmF2ey13ZWJraXQtbWFzay1pbWFnZTpsaW5lYXItZ3JhZGllbnQodG8gcmlnaHQsIzAwMCBjYWxjKDEwMCUgLSAzMHB4KSx0cmFuc3BhcmVudCk7JwogICAgICAgICdtYXNrLWltYWdlOmxpbmVhci1ncmFkaWVudCh0byByaWdodCwjMDAwIGNhbGMoMTAwJSAtIDMwcHgpLHRyYW5zcGFyZW50KX19XG48L3N0eWxlPlxuJykKZm9yIGYgaW4gWydlcHN0Yi9pbmRleC5odG1sJywgJ2Vwc3RiLWNvbGxlZ2UvaW5kZXguaHRtbCddOgogICAgcCA9IFJPT1QgKyAnLycgKyBmCiAgICBzID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKICAgIGlmICdyZXBlcmFnZSA6IGxlIGJhbmRlYXUnIGluIHM6CiAgICAgICAgcHJpbnQoZiwgJ2FscmVhZHkgcGF0Y2hlZCcpOyBjb250aW51ZQogICAgbSA9IHJlLnNlYXJjaChyJzwvaGVhZD4nLCBzKQogICAgaWYgbm90IG06CiAgICAgICAgcHJpbnQoZiwgJ05PIEhFQUQnKTsgY29udGludWUKICAgIHMgPSBzWzptLnN0YXJ0KCldICsgUlVMRSArIHNbbS5zdGFydCgpOl0KICAgIG9wZW4ocCwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQogICAgcHJpbnQoZiwgJ3BhdGNoZWQnLCBsZW4ocykpCg==' | base64 -d > /tmp/fix2.py
+          python3 /tmp/fix2.py .
+      - name: commit
+        run: |
+          git config user.name "epsfacile-publisher"
+          git config user.email "contact@epsfacile.ma"
+          git add -A
+          git diff --cached --quiet && echo "nothing" || git commit -m "epsTB: reperage du bandeau d onglets defilant sur mobile"
+          git push
