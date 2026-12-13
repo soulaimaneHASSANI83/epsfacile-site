@@ -1,0 +1,23 @@
+name: patch4
+on:
+  push:
+    branches: [main]
+jobs:
+  patch:
+    if: contains(github.event.head_commit.message, 'RUN-PATCH4')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: appliquer
+        run: |
+          python3 2-patch4.py .
+          rm -f .github/workflows/patch4.yml 1-workflow-patch4.yml 2-patch4.py
+      - name: committer
+        run: |
+          git config user.name "epsfacile-publisher"
+          git config user.email "contact@epsfacile.ma"
+          git add -A
+          git diff --cached --quiet && echo "rien a committer" || git commit -m "Logo EPS Facile: hexagone dans l en-tete, icone teal (favicon ico/png, apple-touch-icon, manifest)"
+          git push
