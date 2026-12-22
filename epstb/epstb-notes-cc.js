@@ -192,6 +192,7 @@
       }
     }
     var pupils = [], seen = {}, headerAt = -1, strict = [], loose = [];
+    var named = 0, skippedHeader = 0, skippedDup = 0;
     var HEAD = /النقطة|التغيب|الفرض|ملاحظات|رقمالتلميذ|اسمالتلميذ|المعدل/;
     for (i = 0; i < Math.min(rows.length, 40); i++) {
       if ((rows[i] || []).some(function (c) { return /التلميذ|eleve|اسم/.test(norm(c)); })) { headerAt = i; break; }
@@ -209,15 +210,23 @@
         if (ar >= 3 && ar > bestLen && !/^[\d\s\-\/.:]+$/.test(v)) { name = v; bestLen = ar; }
       }
       if (!name) continue;
-      if (HEAD.test(norm(name))) continue;
+      named++;
+      if (isHeaderLabel(name) && !massar) { skippedHeader++; continue; }
       var key = massar || ("x" + i);
-      if (seen[key]) continue;
+      if (seen[key]) { skippedDup++; continue; }
       seen[key] = 1;
       var rec = { key: key, massar: massar, name: name, birth: birth };
       if (massar) strict.push(rec); else loose.push(rec);
     }
     pupils = strict.length ? strict : loose;
-    return { meta: meta, pupils: pupils };
+    return { meta: meta, pupils: pupils, stats: { rows: rows.length, named: named, kept: pupils.length, skippedHeader: skippedHeader, skippedDup: skippedDup, loose: strict.length ? 0 : loose.length } };
+  }
+
+  var HEADERS = ["اسمالتلميذ", "التلميذ", "الاسم", "الاسمالكامل", "اسم", "eleve", "nomeleve", "nomprenom", "nom"];
+  function isHeaderLabel(v) {
+    var n = norm(v);
+    for (var i = 0; i < HEADERS.length; i++) if (n === HEADERS[i]) return true;
+    return false;
   }
 
   function labelHit(list, n) {
@@ -640,8 +649,22 @@
           var parsed = parseMassar(rows);
           if (!parsed.pupils.length) { msgs.push(f.name + " : aucun élève reconnu."); }
           else {
+            var avant = 0, ex = DB.classes.filter(function (x) { return norm(x.name) === norm(parsed.meta.classe || ""); })[0];
+            if (ex) avant = ex.pupils.length;
             var c = classFromMassar(parsed, f.name);
             msgs.push(c.name + " : " + c.pupils.length + " élèves.");
+            var st = parsed.stats || {};
+            var lus = st.named || c.pupils.length, gardes = c.pupils.length;
+            if (lus > gardes) {
+              msgs.push("ATTENTION — " + f.name + " : " + lus + " ligne(s) avec un nom lue(s), " + gardes + " élève(s) retenu(s). " +
+                (lus - gardes) + " ligne(s) écartée(s) comme en-tête ou doublon. Vérifiez la liste des élèves avant de saisir les notes.");
+            }
+            if (avant && c.pupils.length !== avant) {
+              msgs.push("ATTENTION — " + c.name + " : " + avant + " élève(s) dans l’application, " + c.pupils.length + " dans ce fichier.");
+            }
+            if (st.loose) {
+              msgs.push("Remarque — " + c.name + " : " + st.loose + " élève(s) sans numéro Massar reconnu ; vérifiez les numéros dans le fichier.");
+            }
           }
           if (++done === list.length) { save(); renderAll(); window.alert(msgs.join("\n")); }
         }).catch(function (err) {
