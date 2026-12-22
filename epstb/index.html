@@ -101,6 +101,7 @@ var oc=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=funct
 @media(max-width:700px){nav{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 30px),transparent)}}
 </style>
 <link rel="canonical" href="https://epsfacile.ma/epstb/">
+<link rel="stylesheet" href="epstb-notes-cc.css">
 </head><body>
 <div class="printhdr" aria-hidden="true"><span class="ph1">epsTB — tableau de bord du professeur d’EPS</span><span class="ph2"></span><div class="ph3"></div></div>
 <header><a class="btn" href="https://epsfacile.ma/" style="text-decoration:none;background:#2f6fb0;color:#fff;font-weight:600;display:inline-flex;align-items:center;gap:8px"><img src="../assets/img/logo-epsfacile.svg?v=2" width="26" height="26" alt="EPS Facile" style="background:#fff;border-radius:7px;padding:2px">&#8592; epsfacile.ma</a><h1>epsTB <span class="small" style="color:#cfe0f5">tableau de bord du professeur d'EPS</span></h1>
@@ -147,11 +148,11 @@ function load(){try{const j=localStorage.getItem(KEY);S=j?JSON.parse(j.split("Co
 function save(){localStorage.setItem(KEY,JSON.stringify(S));}
 load();
 const profileOk=()=>S.teacher.name.trim()&&S.teacher.assoc.trim();
-const TABS=[["home","Accueil"],["profile","1. Profil du professeur"],["classes","2. Classes confiées"],["cycles","3. Répartition par cycles"],["plan","3 bis. Planning des séances"],["absences","Suivi des absences"],["pupil","Suivi par élève"],["obs","4. Grille d'observation"],["notes","5. Notes et moyennes"],["bank","6. Banque de séances"],["assoc","7. Association sportive"],["tests","8. Tests physiques (Massar)"],["ref","Référence : note 142"]];
+const TABS=[["home","Accueil"],["profile","1. Profil du professeur"],["classes","2. Classes confiées"],["cycles","3. Répartition par cycles"],["plan","3 bis. Planning des séances"],["absences","Suivi des absences"],["pupil","Suivi par élève"],["obs","4. Grille d'observation"],["notes","5. Notes et moyennes"],["bank","6. Banque de séances"],["assoc","7. Association sportive"],["tests","8. Tests physiques (Massar)"],["notescc","9. Notes CC (Massar)"],["ref","Référence : note 142"]];
 let view=(location.hash||"#home").slice(1);if(!TABS.some(t=>t[0]===view))view="home";
 function go(v){if(!profileOk()&&v!=="profile"&&v!=="ref"){view="profile";}else view=v;location.hash=view;render();}
 function renderNav(){document.getElementById("nav").innerHTML=TABS.map(t=>`<a class="${view===t[0]?"on":""} ${(!profileOk()&&!["profile","ref"].includes(t[0]))?"lock":""}" onclick="go('${t[0]}')">${t[1]}</a>`).join("");}
-function render(){if(!profileOk()&&!["profile","ref"].includes(view))view="profile";renderNav();const f={home,profile,classes,cycles,plan,absences,pupil,obs,notes,bank,assoc,tests,ref}[view];document.getElementById("app").innerHTML=f();if(window["after_"+view])window["after_"+view]();}
+function render(){if(!profileOk()&&!["profile","ref"].includes(view))view="profile";renderNav();const f={home,profile,classes,cycles,plan,absences,pupil,obs,notes,bank,assoc,tests,notescc,ref}[view];document.getElementById("app").innerHTML=f();if(window["after_"+view])window["after_"+view]();}
 function lvLabel(l){return{TC:"Tronc commun","1BAC":"1ère année Bac","2BAC":"2ème année Bac"}[l]||l;}
 
 /* ---------- HOME ---------- */
@@ -1557,4 +1558,28 @@ render();
   window.addEventListener('afterprint',phUnwrap);
 })();
 </script>
+<script src="epstb-notes-cc.js"></script>
+<!--
+  ============================================================================
+  Module « Notes de contrôle continu (Massar) » pour epsTB — fragment à coller.
+  Quatre ajouts seulement, aucun autre écran n'est modifié.
+
+  1) dans <head>          : <link rel="stylesheet" href="epstb-notes-cc.css">
+  2) avant </body>        : <script src="epstb-notes-cc.js"></script>  puis ce bloc
+  3) dans la liste TABS   : ["notescc","9. Notes CC (Massar)"]
+  4) dans render()        : ajouter « notescc » à l'objet {home,profile,...,ref}
+  ============================================================================
+-->
+<script>
+  /* écran : le module fournit son conteneur */
+  function notescc(){ return EPSTB_NotesCC.screen(); }
+
+  /* montage après le rendu de l'écran (epsTB appelle déjà window["after_"+vue]) */
+  window.after_notescc = function () {
+    EPSTB_NotesCC.mount(document.getElementById('ncc-root'), {
+      getClasses: function () { return S.classes; }   /* classes déjà importées dans l'application */
+    });
+  };
+</script>
+
 </body></html>
