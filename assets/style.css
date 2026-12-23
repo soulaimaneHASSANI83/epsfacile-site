@@ -92,12 +92,12 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,su
 /* ---------- en-tête : collant, voile ivoire, ombre à la descente ---------- */
 .site-head{
   position:sticky;top:0;z-index:50;
-  background:rgba(246,241,230,.86);
+  background:rgba(246,241,230,.97)!important;
   -webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);
   border-bottom:1px solid var(--rule);
   transition:box-shadow var(--t2) var(--ease),background var(--t2) var(--ease)
 }
-.site-head.is-stuck{background:rgba(246,241,230,.96);box-shadow:0 12px 32px -20px rgba(29,27,23,.45)}
+.site-head.is-stuck{background:rgba(246,241,230,.99);box-shadow:0 12px 32px -20px rgba(29,27,23,.45)}
 .head-in{max-width:var(--shell);margin:0 auto;padding:0 var(--pad)}
 .head-top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
 .brand{
