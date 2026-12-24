@@ -77,6 +77,11 @@ body::after{
 }
 
 img{max-width:100%;height:auto}
+.art-fig{margin:26px 0 32px}
+.art-fig img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:14px;background:var(--paper-2)}
+.art-fig figcaption{font-family:var(--sans);font-size:13.5px;color:var(--ink-2);margin-top:10px;line-height:1.45;max-width:var(--measure)}
+.art-author{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--ink-2);margin:8px 0 22px}
+.art-author b{color:var(--ink);font-weight:600}
 a{
   color:var(--accent);text-decoration:none;
   border-bottom:1px solid rgba(43,87,72,.28);
