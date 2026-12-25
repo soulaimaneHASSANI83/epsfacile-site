@@ -813,17 +813,17 @@
       '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
       '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
       '<Default Extension="xml" ContentType="application/xml"/>' +
-      '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
-      '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>';
+      '<Override PartName="\x2fxl\x2fworkbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
+      '<Override PartName="\x2fxl\x2fstyles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>';
     sheets.forEach(function (s, i) {
-      ct += '<Override PartName="/xl/worksheets/sheet' + (i + 1) + '.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>';
+      ct += '<Override PartName="\x2fxl\x2fworksheets\x2fsheet' + (i + 1) + '.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>';
     });
     ct += "</Types>";
     files.push({ name: "[Content_Types].xml", text: ct });
     files.push({
       name: "_rels/.rels", text: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
         '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
-        '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/>' +
+        '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl\x2fworkbook.xml"/>' +
         "</Relationships>"
     });
     var wb = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
@@ -837,9 +837,9 @@
     });
     wb += "</sheets></workbook>";
     rels += '<Relationship Id="rId' + (sheets.length + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>';
-    files.push({ name: "xl/workbook.xml", text: wb });
+    files.push({ name: "xl\x2fworkbook.xml", text: wb });
     files.push({ name: "xl/_rels/workbook.xml.rels", text: rels });
-    files.push({ name: "xl/styles.xml", text: STYLES });
+    files.push({ name: "xl\x2fstyles.xml", text: STYLES });
     return zipStore(files);
   }
 
