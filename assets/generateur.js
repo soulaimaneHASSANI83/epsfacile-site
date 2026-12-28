@@ -85,11 +85,14 @@
     return rows;
   }
 
-  function blocSituation(s, i, minutes, niveau, place) {
+  function blocSituation(s, i, minutes, niveau, place, espaceTxt) {
     return '<div class="gen-situ">'
       + '<h4>Situation ' + (i + 1) + " — " + esc(s.titre) + ' <span class="gen-temps">' + minutes + " min</span></h4>"
       + '<p class="gen-but"><b>But :</b> ' + esc(s.but) + "</p>"
       + '<p><b>Dispositif :</b> ' + esc(s.dispositif) + "</p>"
+      + (s.plein && espaceTxt && espaceTxt !== "Terrain entier"
+        ? '<p class="gen-ph">[Espace indiqué : ' + esc(espaceTxt) + '. Cette situation demande un terrain entier. Version réduite sur cet espace : ' + esc(s.demi) + ']</p>'
+        : "")
       + '<p><b>Ce que dit l\'enseignant :</b> « ' + esc(s.consigne) + ' »</p>'
       + '<p><b>Ce qu\'il regarde :</b> ' + esc(s.observe) + "</p>"
       + (place ? '<p class="gen-ph">' + place + "</p>" : "")
@@ -156,7 +159,7 @@
       if (eff && eff > 24 && i === st.idx[0]) {
         place = '<span class="gen-ph">[à organiser pour ' + eff + " élèves : deux vagues, un observateur par élève qui attend.]</span>";
       }
-      html += blocSituation(sp.situations[i], i, minutes, niv, place);
+      html += blocSituation(sp.situations[i], i, minutes, niv, place, esp);
     });
 
     /* différenciation */
