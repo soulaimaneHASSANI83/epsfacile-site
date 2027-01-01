@@ -627,8 +627,8 @@ html.js [data-rv].rv-in{opacity:1;transform:none}
 @media (max-width:760px){.brand-mark{width:30px;height:30px}}
 
 /* galerie de captures (rubrique orientation) */
-.galerie{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:18px 0 26px}
+.galerie{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0 26px;max-width:860px}
 .galerie figure{margin:0}
 .galerie img{width:100%;height:auto;border:1px solid #e2d9c6;border-radius:10px;background:#fff}
 .galerie figcaption{font-size:12.5px;line-height:1.5;color:#5d635c;margin-top:6px}
-@media(max-width:560px){.galerie{grid-template-columns:1fr 1fr;gap:12px}}
+@media(max-width:760px){.galerie{grid-template-columns:1fr 1fr;gap:12px;max-width:none}}
